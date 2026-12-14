@@ -1,6 +1,6 @@
 """Check candidate token shapes from a local UTF-8 file."""
 
-from __future__ import annotations
+from __future__ import annotations                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import sys
