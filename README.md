@@ -26,3 +26,5 @@ checked=2 format_matches=1 invalid=1
 The file contains one candidate per line. Blank lines, including lines containing only whitespace, are ignored. A match has exactly three nonempty dot-separated parts, with each part containing only ASCII letters, digits, underscores, or hyphens. Characters are case-sensitive, and surrounding whitespace on a candidate line prevents a match.
 
 The counts describe format only; they do not establish whether a value is a real or active token. The checker reads the local file and prints counts, not candidate values.
+
+<!-- last-checked: 2026-12-18 -->
