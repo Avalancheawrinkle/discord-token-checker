@@ -27,4 +27,4 @@ The file contains one candidate per line. Blank lines, including lines containin
 
 The counts describe format only; they do not establish whether a value is a real or active token. The checker reads the local file and prints counts, not candidate values.
 
-<!-- last-checked: 2026-12-18 -->
+<!-- last-checked: 2026-12-19 -->
